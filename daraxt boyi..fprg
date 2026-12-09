@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="output2"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:26:10 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAyOjQzOjExICI7MjMxOA=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjI2OjEwICI7OTsyNDM1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, yil" type="Integer" array="False" size=""/>
+            <assign variable="yil" expression="40"/>
+            <for variable="i" start="1" end="5" direction="inc" step="1">
+                <assign variable="yil" expression="yil+25"/>
+                <output expression="i&amp;&quot;yil=&quot;&amp;yil&amp;&quot; sm&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
